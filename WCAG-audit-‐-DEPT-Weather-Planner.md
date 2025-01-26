@@ -9,7 +9,7 @@ Ik heb een positieve uitslag gekregen van de lighthouse test ( zie screenshot hi
 1. Properly sized images, de afbeeldingen hadden de juiste size per scherm.
 2. Has a <meta name="viewport"> tag with width or initial-scale, dit optimaliseert de pagina niet alleen voor mobiele schermformaten, maar voorkomt ook een vertraging van 300 milliseconden bij gebruikersinvoer.
 
-_Accessibility punten; _
+_Accessibility punten;_
 1. Interactive controls are keyboard focusable, dit houdt in dat alle buttons of invoervelden in de pagina makkelijk te navigeren zijn met enkel de toetsenbord.
 2. The page has a logical tab order, dit houdt in dat als je met de 'tab' knop navigeert door te pagina dat alle knoppen een logische volgorde hebben op basis van hoe de pagina er uit ziet.
 3. Visual order on the page follows DOM order, betekent dat de volgorde waarin elementen visueel op de pagina verschijnen overeenkomt met de volgorde waarin ze in de HTML (DOM-structuur) staan. Dit is belangrijk voor toegankelijkheid en gebruikerservaring.
