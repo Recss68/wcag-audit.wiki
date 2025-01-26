@@ -3,7 +3,7 @@
 ![image](https://github.com/user-attachments/assets/06fba88d-0b85-4125-be22-959034d738a5)
 
 ## #1 Lighthouse Test
-Ik heb een positieve uitslag gekregen van de lighthouse test ( zie screenshot hier boven ).
+Ik heb een redelijk positieve uitslag gekregen van de lighthouse test ( zie screenshot hier boven ).
 
 ### Dit waren enkele plus punten:
 1. Properly sized images, de afbeeldingen hadden de juiste size per scherm.
